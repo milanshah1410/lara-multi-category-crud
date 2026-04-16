@@ -13,7 +13,7 @@ http://127.0.0.1:8000/categories
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/milanshah1410/lara-multi-category-crud.git
 cd your-project
 ```
 
@@ -52,8 +52,6 @@ php artisan db:seed --class=CategorySeeder
 ```bash
 php artisan serve
 ```
-
----
 
 
 ## 👨‍💻 Author
